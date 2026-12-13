@@ -1,3 +1,4 @@
+import "./lib/alexa-storage";
 import { StrictMode, Component } from "react";
 import type { ErrorInfo, ReactNode } from "react";
 import { createRoot } from "react-dom/client";
